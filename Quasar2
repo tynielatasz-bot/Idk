@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.obscuravm.com/scripts/1630832453400717901"))()
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/7a8b90f8b330898abf2504d696fc55f7d662257b2db56bddcf4c39271be0caf3/download"))()
